@@ -1,8 +1,8 @@
-Welcome to the ChewTube wiki!
+Welcome to the chewtube wiki!
 
-# ChewTube Design Documents
+# chewtube Design Documents
 
-[ChewTube Live]()
+[chewtube Live]()
 
 + [MVP List](mvp-list)
 + [Schema](schema)
