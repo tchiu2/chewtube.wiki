@@ -24,7 +24,7 @@ chewtube, a YouTube clone, is a video-sharing application that allows users to u
 ### 6. Search (Target completion: 1/31/2019, 1 day)
   + Users can search for videos and channels by name/title
 
-### 7. Production README (04/13/2018, 0.5 days)
+### 7. Production README (2/1/2019, 0.5 days)
 
 ## Bonus Features
   + **Number of plays**: Videos display number of views
