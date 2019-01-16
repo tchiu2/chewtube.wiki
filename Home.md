@@ -4,7 +4,7 @@ Welcome to the ChewTube wiki!
 
 [ChewTube Live]()
 
-+ [MVP list](mvp-list)
++ [MVP List](mvp-list)
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
