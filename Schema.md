@@ -14,6 +14,7 @@
 
 + index on `username, unique: true`
 + index on `session_token, unique: true`
++ ActiveStorage relation for `user_image`
   
 ## `videos`
 | column name          | data type | details                        |
@@ -21,13 +22,13 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `description`        | string    | optional                       |
-| `video_url`          | string    | not null                       |
 | `uploader_id`        | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `uploader_id` references `users`
 + index on `uploader_id`
++ ActiveStorage relation for `video` file and `thumbnail` image
   
 ## `likes`
 | column name       | data type | details                        |
@@ -35,15 +36,15 @@
 | `id`              | integer   | not null, primary key          |
 | `dislike`         | boolean   | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `video_id`        | integer   | not null, indexed, foreign key |             
+| `likeable_type`   | string    | not null, indexed              |             
+| `likeable_id`     | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `video_id` references `video`
-+ index on `[:video_id, :user_id], unique: true`
-+ index on `:user_id, unique: true`
-+ `dislike` if `true` indicates that a user disliked a video
++ `likeable_type` and `likeable_id` enable polymorphic `likes` for comments and videos
++ index on `[:likeable_type, :likeable_id, :user_id], unique: true`
++ `dislike` if `true` indicates that a user disliked a video/comment
 
 ## `comments`
 | column name       | data type | details                        |
@@ -72,23 +73,6 @@
 
 + `user_id` references `users`  
 + `video_id` references `video`
-
-## `likes`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `dislike`         | boolean   | not null                       |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `likeable_type`   | string    | not null, indexed              |             
-| `likeable_id`     | integer   | not null, indexed, foreign key |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `user_id` references `users`  
-+ `likeable_type` and `likeable_id` enable polymorphic associations for `likes`
-+ this will replace the original table for video `likes` and allow users to like comments
-+ index on `[:likeable_type, :likeable_id, :user_id], unique: true`
-+ `dislike` if `true` indicates that a user disliked a video/comment
 
 ## `channels`
 | column name          | data type | details                        |
