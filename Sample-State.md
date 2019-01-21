@@ -59,6 +59,8 @@
         id: 1,
         body: "that looks delicious!",
         created_at: "2019-01-16",
+        numLikes: 5,
+        numDislikes: 2,
         userId: 1,
         videoId: 1
       },
@@ -66,6 +68,8 @@
         id: 4,
         body: "amazing!",
         created_at: "2019-01-16",
+        numLikes: 20,
+        numDislikes: 1,
         userId: 25,
         videoId: 2
       },
