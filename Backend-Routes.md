@@ -30,5 +30,7 @@
 ### `likes`
 + `POST /api/videos/:video_id/likes` - like a video
 + `DELETE /api/videos/:video_id/likes` - unlike a video
++ `POST /api/comments/:id/likes` - like a video
++ `DELETE /api/comments/:id/likes` - unlike a video
 
 Note: likes does not include a `GET` route because we will have these routes render the `api/video/show.json.jbuilder` view. See [Sample State](sample-state).
