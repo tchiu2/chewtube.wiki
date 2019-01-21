@@ -12,14 +12,16 @@ chewtube, a YouTube clone, is a video-sharing application that allows users to u
   + Logged in users can upload videos
   + Videos will appear on the uploader's channel
   + Users will be able to view and play videos from all other users
+  + Users can delete videos that they have uploaded
 
-### 4. Likes/Dislikes on videos (Target completion: 1/28/2019, 2 days)
-  + Logged in users can like/dislike videos (max once per video per user)
-  + The like/dislike count is displayed on each video
+### 4. Likes/Dislikes on videos and comments (Target completion: 1/28/2019, 2 days)
+  + Logged in users can like/dislike videos and comments (max once per video/comment per user)
+  + The like/dislike count is displayed on each video/comment
 
 ### 5. Comments on videos (Target completion: 1/30/2019, 2 days)
   + All users can see comments posted on all videos
   + Logged in users can comment on any video
+  + Users can delete their own comments
 
 ### 6. Search (Target completion: 1/31/2019, 1 day)
   + Users can search for videos and channels by name/title
@@ -28,7 +30,6 @@ chewtube, a YouTube clone, is a video-sharing application that allows users to u
 
 ## Bonus Features
   + **Number of plays**: Videos display number of views
-  + **Likes/dislikes on comments**: Users can like/dislike comments on videos (max once per comment per user)
   + **Channels and subscriptions**: 
     * A channel will be created for each user immediately after sign up. 
     * Users can subscribe to other channels.
